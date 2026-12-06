@@ -8,10 +8,10 @@
 turbowarp Javasprict（カスタム拡張機能）
 
 ## 動作環境・スペック要件
-![IE6](https://github.com/yutooooo0612/kusoge-1/blob/main/DSCN0415.JPG?raw=true)
-WindowsXPSP3の標準、IE6SP3では、動作しません。
-最低動作要件：動くギリギリのスペック
-推奨動作要件：ぬるぬる動くPC
+![IE6](https://github.com/yutooooo0612/kusoge-1/blob/main/DSCN0415.JPG?raw=true)  
+WindowsXPSP3の標準、IE6SP3では、動作しません。  
+最低動作要件：動くギリギリのスペック  
+推奨動作要件：ぬるぬる動くPC  
 
 ## 遊び方
 ①[ここにアクセス](https://yutooooo0612.github.io/kusoge-1/)  
